@@ -46,8 +46,3 @@ An interactive AI health diagnostics dashboard built with **Python** and **Strea
 | **Cardiovascular & Respiratory** | Oxygen Saturation (SpO2) | `70 – 100` | % |
 
 ---
-
-## ⚠️ Medical Disclaimer
-
-> [!CAUTION]
-> This AI tool is for educational purposes only and does not replace professional medical advice, diagnosis, or treatment.
